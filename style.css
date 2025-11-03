@@ -1,0 +1,29 @@
+  .container {
+      display: flex;
+      flex-direction: row; /* Try changing to 'column' */
+      justify-content: space-between; /* Try: center, flex-start, flex-end, space-around */
+      align-items: center; /* Try: stretch, flex-start, flex-end */
+      flex-wrap: wrap; /* Items will move to next line if there's no space */
+      border: 3px solid #333;
+      height: 300px;
+      padding: 10px;
+      background-color: #f8f8f8;
+    }
+
+    .item {
+      flex: 1; /* Each item takes equal width */
+      align-self: flex-start; /* Overrides container's align-items for this item */
+      order: 2; /* Changes display order (lower = appears earlier) */
+      margin: 10px;
+      padding: 20px;
+      background-color: lightblue;
+      border: 2px solid steelblue;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+
+    .item:first-child {
+      order: 1; /* Show how order affects item position */
+      background-color: lightcoral;
+    }

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Navigation Bar</title>
+  <style>
+    /* Basic page setup */
+    body {
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #746a6a;
+    }
+
+    /* Navigation Bar Container */
+    nav {
+      display: flex;
+      justify-content: space-between; /* Space between logo and links */
+      align-items: center; /* Vertically center items */
+      background-color: #222;
+      color: white;
+      padding: 15px 40px;
+      flex-wrap: wrap; /* Makes navbar responsive */
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* Navigation Links */
+    .nav-links {
+      display: flex;
+      gap: 25px; /* Space between links */
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #00bcd4;
+    }
+
+    /* Search Button */
+    .search-btn {
+      background-color: #00bcd4;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .search-btn:hover {
+      background-color: #0195a4;
+    }
+
+    /* Responsive: stack links on small screens */
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .nav-links a {
+        padding: 8px 0;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">MyWebsite</div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Courses</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <button class="search-btn">Search</button>
+  </nav>
+
+</body>
+</html>
